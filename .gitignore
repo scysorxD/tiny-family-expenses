@@ -78,3 +78,6 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# Git worktrees (local agent isolation)
+.worktrees/
