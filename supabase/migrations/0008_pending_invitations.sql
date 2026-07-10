@@ -176,5 +176,3 @@ grant execute on function public.reject_pending_invitation(uuid) to authenticate
 grant execute on function public.list_room_invitations(uuid) to authenticated;
 
 -- Revoke grants on dropped functions (no-op if already gone, but safe)
-revoke execute on function public.get_invitation_preview(uuid) from authenticated;
-revoke execute on function public.accept_invitation(uuid) from authenticated;
